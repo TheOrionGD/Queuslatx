@@ -1,4 +1,4 @@
-# 🎟️ QueueFlowOS
+# 🎟️ QueuslatxOS
 
 ```text
   ____                             _____ _                 ___  ____  
@@ -9,12 +9,12 @@
  \___\_\\__,_|\___|\__,_|\___|    |_|   |_|\___/ \_/\_/   \___/|____| 
 ```
 
-**QueueFlowOS**: An advanced, memory-safe, priority-based waiting list and dynamic seat management system built in C.
+**QueuslatxOS**: An advanced, memory-safe, priority-based waiting list and dynamic seat management system built in C.
 
 ---
 
 ## 📌 Project Overview
-**Project Name**: QueueFlow-Manager (QueueFlowOS)
+**Project Name**: Queuslatx (QueuslatxOS)
 
 **Project Type**: ACADEMIC PROJECT / SYSTEM APPLICATION
 
@@ -60,7 +60,7 @@ Managing pointers during complex queue re-ordering reinforced my understanding o
 - Full SQL database integration (SQLite/PostgreSQL).
 
 ### Developer Message
-*"I believe in the power of C. QueueFlowOS is my love letter to efficient systems programming."*
+*"I believe in the power of C. QueuslatxOS is my love letter to efficient systems programming."*
 
 ---
 
@@ -84,7 +84,7 @@ Managing pointers during complex queue re-ordering reinforced my understanding o
 ---
 
 ## 1. Introduction <a name="introduction"></a>
-Welcome to QueueFlowOS! This system provides a fully functioning, console-based waiting list and seat allocation platform. It simulates real-world scenarios such as railway reservations, airline ticketing, or theater seating.
+Welcome to QueuslatxOS! This system provides a fully functioning, console-based waiting list and seat allocation platform. It simulates real-world scenarios such as railway reservations, airline ticketing, or theater seating.
 
 ## 2. Core Features <a name="core-features"></a>
 - **Dynamic Seat Allocation**: Add or remove seats while the system is running.

@@ -2,7 +2,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Terminal animation sequence
     const terminalLines = [
         { type: 'input', text: './waiting_list' },
-        { type: 'output', text: 'Initializing QueueFlow Manager...' },
+        { type: 'output', text: 'Initializing Queuslatx Manager...' },
         { type: 'output', text: 'Loading previous data from bookings.dat...' },
         { type: 'output', text: 'Waitlist data restored successfully.' },
         { type: 'output', text: 'Seats Capacity: 15' },
@@ -26,7 +26,7 @@ document.addEventListener('DOMContentLoaded', () => {
             // Add final blinking prompt
             const finalPrompt = document.createElement('div');
             finalPrompt.className = 'line typing';
-            finalPrompt.innerHTML = '<span class="prompt">QueueFlow></span>';
+            finalPrompt.innerHTML = '<span class="prompt">Queuslatx></span>';
             terminalBody.appendChild(finalPrompt);
             return;
         }
@@ -35,7 +35,7 @@ document.addEventListener('DOMContentLoaded', () => {
         div.className = lineData.type === 'input' ? 'line typing' : 'line output';
 
         if (lineData.type === 'input') {
-            div.innerHTML = '<span class="prompt">QueueFlow></span>';
+            div.innerHTML = '<span class="prompt">Queuslatx></span>';
         }
 
         terminalBody.appendChild(div);
